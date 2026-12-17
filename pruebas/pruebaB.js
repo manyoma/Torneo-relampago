@@ -4,7 +4,7 @@ const {
     crearTabla,
     buscarEquipo,
     registrarPartido
-} = require("../src/equipo.js");
+} = require("../src/equipos.js");
 
 console.log("--- crearEquipo ---");
 console.log(JSON.stringify(crearEquipo(" Tigres ")));
