@@ -1,6 +1,3 @@
-// Parte del Coder 1: resultados de los partidos
-
-// 1. Dice quién ganó según los goles
 function tipoResultado(golesLocal, golesVisitante) {
   if (golesLocal > golesVisitante) {
     return "local";
@@ -11,7 +8,6 @@ function tipoResultado(golesLocal, golesVisitante) {
   }
 }
 
-// 2. Devuelve un texto que describe el partido
 function describirPartido(partido) {
   const resultado = tipoResultado(partido.golesLocal, partido.golesVisitante);
   let final;
@@ -27,7 +23,6 @@ function describirPartido(partido) {
   return `${partido.local} ${partido.golesLocal} - ${partido.golesVisitante} ${partido.visitante} → ${final}`;
 }
 
-// 3. Lanza un error si el partido no es válido
 function validarPartido(partido) {
   if (partido.local === partido.visitante) {
     throw new Error(`Un equipo no puede jugar contra sí mismo (${partido.local})`);
@@ -42,7 +37,6 @@ function validarPartido(partido) {
   }
 }
 
-// 4. Dibuja una barra con un ● por cada gol
 function barraDeGoles(goles) {
   let barra = "";
   for (let i = 0; i < goles; i++) {
